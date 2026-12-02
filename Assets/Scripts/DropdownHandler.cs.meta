@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: c204b525b41f06349b7f76d51f2fef8c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - dropdown: {instanceID: 0}
+  - GroundStageLightPrefab: {fileID: 5122199763235313171, guid: 685c4a1dbf17ebd45827677d61295e5d, type: 3}
+  - TrussStageLightPrefab: {fileID: 6108671968730152622, guid: 43b12b52d94e1ca49bbfea771d54d9c5, type: 3}
+  - BeamLightPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
